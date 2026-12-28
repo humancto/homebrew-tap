@@ -1,6 +1,6 @@
 cask "landit" do
-  version "2.3.2"
-  sha256 "c024ad46f4ff51388f68567f8baa73805fac8e3e00c72cfc933fc3b772d8a858"
+  version "2.3.4"
+  sha256 "473e62d43f212a8e527bb24f918caaf40173b86ca5a1aa908ff4e7ef56ecf935"
 
   url "https://humancto.com/downloads/landit/Landit-v#{version}.dmg"
   name "Landit"
